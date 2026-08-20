@@ -1,8 +1,8 @@
 - 👋 Hi, I’m Jiang Junjie
-- 👀 I’m interested in python,c++,r and c programming language
-- 🌱 I’m currently learning some popular technologies and language programming,such as r,and more instruments to assist me in my work and study.
-- 💞️ I’m looking to create some value by codes.
-- 📫 You can email me by LexusDjjj@outlook.com
+- 👀 I’m interested in Python, C++, R, and C
+- 🌱 I’m currently learning popular technologies and programming languages such as R, as well as more tools to assist me in my work and studies
+- 💞️ I’m looking to create value through code
+- 📫 You can email me at LexusDjjj@outlook.com
 
 <!---
 LexusDjjj/LexusDjjj is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
